@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Tourest — a premium interactive travel experience with immersive destinations and curated journeys." />
+  <meta name="theme-color" content="#071b2e" />
+  <title>Tourest — Beyond The Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Comforter+Brush&family=Heebo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="header" data-header>
+    <div class="container header-container">
+      <a class="logo" href="#home" aria-label="Tourest home">TOUREST<span>✳</span></a>
+      <button class="nav-toggle-btn" data-nav-toggle-btn aria-label="Open menu" aria-expanded="false">
+        <ion-icon name="menu-outline" class="open"></ion-icon>
+        <ion-icon name="close-outline" class="close"></ion-icon>
+      </button>
+      <nav class="navbar" aria-label="Main navigation">
+        <ul class="navbar-list">
+          <li><a href="#home" class="navbar-link">Home</a></li>
+          <li><a href="#about" class="navbar-link">About Us</a></li>
+          <li><a href="#tours" class="navbar-link">Tours</a></li>
+          <li>
+            <a href="#destinations" class="navbar-link">Destinations</a>
+          </li>
+          <li><a href="#blog" class="navbar-link">Blog</a></li>
+          <li><a href="#contact" class="navbar-link">Contact Us</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline nav-booking" data-open-booking>Booking Now <ion-icon
+            name="arrow-forward-outline"></ion-icon></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="section-subtitle">THE WORLD IS YOURS</p>
+          <h1 class="hero-title">Go beyond<br />the ordinary.</h1>
+          <p class="hero-text">
+            Curated escapes, unforgettable places, and journeys that stay with
+            you. Your next great story starts here.
+          </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn-primary">Contact Us <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            <a href="#about" class="btn btn-light">Learn More</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>10k+</strong><span>Happy travelers</span></div>
+            <div><strong>120+</strong><span>Destinations</span></div>
+            <div><strong>15+</strong><span>Years experience</span></div>
+          </div>
+        </div>
+        <div class="hero-image-wrap globe-wrap" aria-label="Animated three-dimensional globe illustration">
+          <div class="globe-halo"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="globe">
+            <div class="globe-map"></div>
+            <span class="globe-pin pin-one"></span>
+            <span class="globe-pin pin-two"></span>
+            <span class="globe-pin pin-three"></span>
+          </div>
+          <div class="globe-label label-one">
+            <span class="label-dot"></span> MALDIVES <b>03° N</b>
+          </div>
+          <div class="globe-label label-two">
+            <span class="label-dot"></span> TOKYO <b>35° N</b>
+          </div>
+          <div class="floating-note">
+            <ion-icon name="airplane-outline"></ion-icon><span><b>Explore without limits</b><small>One planet. Endless
+                stories.</small></span>
+          </div>
+          <div class="globe-coordinates">
+            EARTH / 001 <span>● LIVE EXPLORATION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section destination reveal-section" id="destinations">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-subtitle">DESTINATIONS</p>
+          <h2 class="section-title">Find your somewhere.</h2>
+          <p class="section-description">
+            Find your perfect escape and make memories that last a lifetime.
+          </p>
+        </div>
+        <div class="destination-tools" aria-label="Find a destination">
+          <label class="destination-search">
+            <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+            <input type="search" id="destination-search" placeholder="Search destinations..." autocomplete="off" />
+          </label>
+          <label class="destination-filter-label" for="destination-region">Explore by region</label>
+          <select id="destination-region" class="destination-filter">
+            <option value="all">All destinations</option>
+            <option value="asia">Asia</option>
+            <option value="islands">Islands</option>
+            <option value="mountains">Mountains</option>
+          </select>
+          <p class="destination-results" id="destination-results" aria-live="polite"></p>
+        </div>
+        <div class="destination-grid">
+          <a class="destination-card" href="#tours" data-destination data-region="asia"
+            data-search="thailand bangkok city asia">
+            <img src="./images/Bangkok.jpg" alt="Bangkok city skyline" loading="lazy" />
+            <span class="destination-caption"><small>Bangkok</small><b>Thailand</b></span>
+          </a>
+          <a class="destination-card" href="#tours" data-destination data-region="asia"
+            data-search="malaysia kuala lumpur city asia">
+            <img src="./images/Kuala Lumpur.jpg" alt="Kuala Lumpur skyline" loading="lazy" />
+            <span class="destination-caption"><small>Kuala Lumpur</small><b>Malaysia</b></span>
+          </a>
+          <a class="destination-card" href="#tours" data-destination data-region="asia"
+            data-search="nepal kathmandu mountains hiking">
+            <img src="./images/Kathmandu.jpg" alt="Kathmandu Nepal" loading="lazy" />
+            <span class="destination-caption"><small>Kathmandu</small><b>Nepal</b></span>
+          </a>
+          <a class="destination-card" href="#tours" data-destination data-region="islands"
+            data-search="indonesia bali jakarta island beach">
+            <img src="./images/Indonesia.jpg" alt="Bali Indonesia temple" loading="lazy" />
+            <span class="destination-caption"><small>Jakarta</small><b>Indonesia</b></span>
+          </a>
+          <!-- Maldives -->
+          <a class="destination-card" href="#tours" data-destination data-region="islands"
+            data-search="maldives male beach island tropical">
+            <img src="./images/Maldives.jpg" alt="Maldives tropical island" loading="lazy" />
+
+            <span class="destination-caption">
+              <small>Malé</small>
+              <b>Maldives</b>
+            </span>
+          </a>
+
+          <!-- Japan -->
+          <a class="destination-card" href="#tours" data-destination data-region="asia"
+            data-search="japan tokyo kyoto city">
+            <img src="./images/Kyoto.jpg" alt="Traditional Japanese street" loading="lazy" />
+
+            <span class="destination-caption">
+              <small>Kyoto</small>
+              <b>Japan</b>
+            </span>
+          </a>
+
+          <!-- Switzerland -->
+          <a class="destination-card" href="#tours" data-destination data-region="mountains"
+            data-search="switzerland swiss alps mountains">
+            <img src="./images/Interlaken.jpg" alt="Swiss mountain landscape" loading="lazy" />
+
+            <span class="destination-caption">
+              <small>Interlaken</small>
+              <b>Switzerland</b>
+            </span>
+          </a>
+
+          <!-- Italy -->
+          <a class="destination-card" href="#tours" data-destination data-region="europe"
+            data-search="italy venice europe canal">
+            <img src="./images/Venice.jpg" alt="Venice Italy canal" loading="lazy" />
+
+            <span class="destination-caption">
+              <small>Venice</small>
+              <b>Italy</b>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section popular reveal-section" id="tours">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-subtitle">CURATED EXPERIENCES</p>
+          <h2 class="section-title">Journeys worth remembering</h2>
+          <p class="section-description">
+            Handpicked trips for curious travelers and unforgettable
+            experiences.
+          </p>
+        </div>
+        <div class="tour-grid">
+          <article class="popular-card tilt-card">
+            <div class="tour-image">
+              <img src="./images/Kuala Lumpur.jpg"
+                alt="Kuala Lumpur, Malaysia" loading="lazy" /><span class="card-badge"><ion-icon
+                  name="time-outline"></ion-icon> 12 Days</span>
+            </div>
+            <div class="tour-content">
+              <div class="card-meta">
+                <strong>From $50.00</strong><span class="rating">★★★★★ <small>(2)</small></span>
+              </div>
+              <h3>
+                A good traveler has no fixed plans and is not intent on
+                arriving.
+              </h3>
+              <p class="card-location">
+                <ion-icon name="location-outline"></ion-icon> Kuala Lumpur,
+                Malaysia
+              </p>
+              <a href="#contact" class="text-link" data-book-tour="Kuala Lumpur, Malaysia">Explore tour
+                <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+          </article>
+          <article class="popular-card tilt-card">
+            <div class="tour-image">
+              <img src="./images/Phuket.jpg"
+                alt="Beautiful beach in Thailand" loading="lazy" /><span class="card-badge"><ion-icon
+                  name="time-outline"></ion-icon> 8 Days</span>
+            </div>
+            <div class="tour-content">
+              <div class="card-meta">
+                <strong>From $75.00</strong><span class="rating">★★★★★ <small>(8)</small></span>
+              </div>
+              <h3>Find your own paradise on a beautiful tropical escape.</h3>
+              <p class="card-location">
+                <ion-icon name="location-outline"></ion-icon> Phuket, Thailand
+              </p>
+              <a href="#contact" class="text-link" data-book-tour="Phuket, Thailand">Explore tour
+                <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+          </article>
+          <article class="popular-card tilt-card">
+            <div class="tour-image">
+              <img src="./images/Kathmandu.jpg"
+                alt="Adventure travel in the mountains" loading="lazy" /><span class="card-badge"><ion-icon
+                  name="time-outline"></ion-icon> 10 Days</span>
+            </div>
+            <div class="tour-content">
+              <div class="card-meta">
+                <strong>From $90.00</strong><span class="rating">★★★★★ <small>(5)</small></span>
+              </div>
+              <h3>Take the scenic route and discover something wonderful.</h3>
+              <p class="card-location">
+                <ion-icon name="location-outline"></ion-icon> Kathmandu, Nepal
+              </p>
+              <a href="#contact" class="text-link" data-book-tour="Kathmandu, Nepal">Explore tour
+                <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about reveal-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img src="./images/touriest.jpg"
+            alt="Colorful canal and historic buildings in Venice" loading="lazy" />
+          <div class="experience-badge">
+            <strong>15+</strong><span>Years of<br />experience</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-subtitle">OUR PHILOSOPHY</p>
+          <h2 class="section-title">
+            More than a trip. A whole new perspective.
+          </h2>
+          <p class="about-text">
+            We believe every journey should be easy to plan and exciting to
+            experience. Discover remarkable places, meet new people and enjoy
+            travel with a team that cares about the details.
+          </p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-icon"><ion-icon name="compass-outline"></ion-icon></span>
+              <div>
+                <h3>Tour Guide</h3>
+                <p>Friendly local guides to help you discover more.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><ion-icon name="wallet-outline"></ion-icon></span>
+              <div>
+                <h3>Friendly Price</h3>
+                <p>Thoughtful trips and options for different budgets.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><ion-icon name="umbrella-outline"></ion-icon></span>
+              <div>
+                <h3>Reliable Tour</h3>
+                <p>Helpful support from planning to your return.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" data-open-booking>Booking Now <ion-icon
+              name="arrow-forward-outline"></ion-icon></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blog reveal-section" id="blog">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-subtitle">THE TRAVEL JOURNAL</p>
+          <h2 class="section-title">Notes from the world.</h2>
+          <p class="section-description">
+            Ideas and inspiration to help you plan your next adventure.
+          </p>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card tilt-card">
+            <a class="blog-image" href="#contact"><img
+                src="./images/Mountain sunset.jpg"
+                alt="Traveler looking at a scenic landscape" loading="lazy" /></a>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><ion-icon name="calendar-outline"></ion-icon> 04 Dec</span><span><ion-icon
+                    name="person-outline"></ion-icon> Jony
+                  Bristow</span><span><ion-icon name="time-outline"></ion-icon> 10:30 AM</span>
+              </div>
+              <h3>
+                A good traveler has no fixed plans and is not intent on
+                arriving.
+              </h3>
+              <a href="#" class="text-link" data-read-more data-title="The Art of Travelling"
+                data-location="Adventure & Discovery"
+                data-description="Travel is more than visiting new places. It is about discovering different cultures, meeting wonderful people and creating memories that stay with you forever. Take the scenic route, explore hidden destinations and let every journey tell a new story.">
+                Read More
+                <ion-icon name="arrow-forward-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+          <article class="blog-card tilt-card">
+            <a class="blog-image" href="#contact"><img
+                src="./images/Wooden boat.jpg"
+                alt="Mountain lake travel destination" loading="lazy" /></a>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><ion-icon name="calendar-outline"></ion-icon> 12 Dec</span><span><ion-icon
+                    name="person-outline"></ion-icon> Jony
+                  Bristow</span><span><ion-icon name="time-outline"></ion-icon> 09:15 AM</span>
+              </div>
+              <h3>
+                Seven beautiful places to add to your travel bucket list.
+              </h3>
+              <a href="#" class="text-link" data-read-more data-title="The Art of Travelling"
+                data-location="Adventure & Discovery"
+                data-description="Travel is more than visiting new places. It is about discovering different cultures, meeting wonderful people and creating memories that stay with you forever. Take the scenic route, explore hidden destinations and let every journey tell a new story.">
+                Read More
+                <ion-icon name="arrow-forward-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+          <article class="blog-card tilt-card">
+            <a class="blog-image" href="#contact"><img
+                src="./images/Blue ocean waves.jpg"
+                alt="Ocean waves on a tropical coast" loading="lazy" /></a>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><ion-icon name="calendar-outline"></ion-icon> 20 Dec</span><span><ion-icon
+                    name="person-outline"></ion-icon> Jony
+                  Bristow</span><span><ion-icon name="time-outline"></ion-icon> 11:00 AM</span>
+              </div>
+              <h3>Simple tips to make your next vacation more memorable.</h3>
+              <a href="#" class="text-link" data-read-more data-title="The Art of Travelling"
+                data-location="Adventure & Discovery"
+                data-description="Travel is more than visiting new places. It is about discovering different cultures, meeting wonderful people and creating memories that stay with you forever. Take the scenic route, explore hidden destinations and let every journey tell a new story.">
+                Read More
+                <ion-icon name="arrow-forward-outline"></ion-icon>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+    <div class="booking-dialog-inner">
+      <button class="dialog-close" type="button" data-close-booking aria-label="Close booking form">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+      <p class="section-subtitle">START YOUR JOURNEY</p>
+      <h2 id="booking-title">Plan your next escape.</h2>
+      <p class="dialog-intro">
+        Share a few details and we'll prepare your trip request.
+      </p>
+      <form id="booking-form" class="booking-form">
+        <div class="form-field">
+          <label for="booking-name">Full name</label><input id="booking-name" name="name" type="text"
+            placeholder="Your name" minlength="2" required />
+        </div>
+        <div class="form-field">
+          <label for="booking-email">Email address</label><input id="booking-email" name="email" type="email"
+            placeholder="you@example.com" required />
+        </div>
+        <div class="form-field">
+          <label for="booking-destination">Destination</label><select id="booking-destination" name="destination"
+            required>
+            <option value="">Choose a destination</option>
+            <option>Maldives</option>
+            <option>Thailand</option>
+            <option>Malaysia</option>
+            <option>Nepal</option>
+            <option>Indonesia</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="booking-date">Preferred travel date</label><input id="booking-date" name="date" type="date"
+            required />
+        </div>
+        <div class="form-field">
+          <label for="booking-travelers">Travelers</label><select id="booking-travelers" name="travelers" required>
+            <option value="1">1 traveler</option>
+            <option value="2" selected>2 travelers</option>
+            <option value="3">3 travelers</option>
+            <option value="4">4 travelers</option>
+            <option value="5+">5+ travelers</option>
+          </select>
+        </div>
+        <div class="form-field form-field-full">
+          <label for="booking-message">Anything else? <span>(optional)</span></label><textarea id="booking-message"
+            name="message" rows="3" placeholder="Tell us about your trip..."></textarea>
+        </div>
+        <button class="btn btn-primary booking-submit" type="submit">
+          Send trip request <ion-icon name="arrow-forward-outline"></ion-icon>
+        </button>
+        <p class="booking-feedback" id="booking-feedback" aria-live="polite"></p>
+        <p class="form-disclaimer">
+          Demo form: requests are validated in your browser and are not sent
+          to a travel agency.
+        </p>
+      </form>
+    </div>
+  </dialog>
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">TOUREST<span>✳</span></a>
+        <p>
+          For the love of travel. Discover new places, create memories and
+          make every journey count.
+        </p>
+        <div class="social-list">
+          <a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a><a href="#"
+            aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a><a href="#"
+            aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a><a href="#"
+            aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-title">Top Destination</h3>
+        <ul class="footer-links">
+          <li><a href="#destinations">Indonesia, Jakarta</a></li>
+          <li><a href="#destinations">Maldives, Malé</a></li>
+          <li><a href="#destinations">Australia, Canberra</a></li>
+          <li><a href="#destinations">Thailand, Bangkok</a></li>
+          <li><a href="#destinations">Morocco, Rabat</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Categories</h3>
+        <ul class="footer-links">
+          <li><a href="#tours">Travel</a></li>
+          <li><a href="#blog">Lifestyle</a></li>
+          <li><a href="#blog">Fashion</a></li>
+          <li><a href="#blog">Education</a></li>
+          <li><a href="#blog">Food & Drink</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#tours">Tours</a></li>
+          <li><a href="#contact">Booking</a></li>
+          <li><a href="#contact">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h3 class="footer-title">Get a Newsletter</h3>
+        <p>
+          For the latest deals and tips, travel no further than your inbox.
+        </p>
+        <form class="newsletter-form" data-newsletter-form>
+          <label class="visually-hidden" for="email">Email address</label><input id="email" type="email"
+            placeholder="Email address" required /><button type="submit" aria-label="Subscribe">
+            <ion-icon name="arrow-forward-outline"></ion-icon>
+          </button>
+        </form>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span data-year>2026</span> Tourest. All Rights Reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" data-back-to-top aria-label="Go to top">
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </button>
+</body>
+
+</html>
